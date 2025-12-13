@@ -32,6 +32,7 @@ Please share with anyone who might find it useful and give the repo a star.
 - [Halihax](https://www.halihax.com/) - Halifax, Nova Scotia tech and data community with regular meetups
 - [Volta](https://www.voltaeffect.com/) - Halifax, Nova Scotia AI startup incubator community and events
 - [AI Collective Halifax](https://luma.com/aic-hfx-12-03) - Halifax, Nova Scotia community exploring the frontier of AI
+- [Halifax Partnership Connector Program](https://halifaxpartnership.com/build-your-career/halifax-connector-program/) - Halifax, Nova Scotia connector program to help grow your professional network
 
 ## New Brunswick
 
