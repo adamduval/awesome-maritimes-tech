@@ -24,6 +24,7 @@ Please share with anyone who might find it useful and give the repo a star.
 - [Data For Good Maritimes](https://maritimes.dataforgood.ca/) - Datathons for social good
 - [TechImpact](https://www.techimpact.it/) - Organization focused on digital transformations in Atlantic Canada
 - [Startup Atlantic](https://startupatlantic.ca/) - Startup hub with tech-related events
+- [Entrevestor](https://entrevestor.com/) - Atlantic Canadian startup news
 
 ## Nova Scotia
 
@@ -33,6 +34,8 @@ Please share with anyone who might find it useful and give the repo a star.
 - [Volta](https://www.voltaeffect.com/) - Halifax, Nova Scotia AI startup incubator community and events
 - [AI Collective Halifax](https://luma.com/aic-hfx-12-03) - Halifax, Nova Scotia community exploring the frontier of AI
 - [Halifax Partnership Connector Program](https://halifaxpartnership.com/build-your-career/halifax-connector-program/) - Halifax, Nova Scotia connector program to help grow your professional network
+- [Third Wednesday](https://www.facebook.com/thirdwednesday/) - Halifax tech, Nova Scotia media and marketing meetup 
+- [Queer Tech Halifax Meetup](https://community.queertech.org/events?administrative_area_level_1=NS&administrative_area_level_2=Halifax+Regional+Municipality&country=Canada&country_code=CA&lat=44.8857087&lng=-63.1005273&bounds=%5B%5B45.2755641%2C-64.24085219999999%5D%2C%5B43.9251279%2C-59.6619676%5D%5D&address=Halifax+Regional+Municipality%2C+NS%2C+Canada&location_level=administrative_area_level_2) - Halifax, Nova Scotia meetup to connect communities to support and empower 2SLGBTQIA+ people in the tech industry
 
 ## New Brunswick
 
