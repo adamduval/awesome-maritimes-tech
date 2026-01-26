@@ -52,8 +52,10 @@ Please share with anyone who might find it useful and give the repo a star.
 
 ## Prince Edward Island
 
-- [Prince Edward Island IT Alliance](https://peiitalliance.com/)- PEI tech hub, events, dev groups, tech news
+- [Prince Edward Island IT Alliance](https://peiitalliance.com/) - PEI tech hub, events, dev groups, tech news
 
+## Bonus Section - Newfoundland
+- [Tech NL](https://technl.ca/) - Newfoundland & Labrador, one stop shop tech in Newfoundland and Labrador, jobs, upskilling, news, events and more
 
 ---
 <div align="center">
