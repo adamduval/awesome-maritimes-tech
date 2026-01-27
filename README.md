@@ -36,9 +36,12 @@ Please share with anyone who might find it useful and give the repo a star.
 - [Halifax Partnership Connector Program](https://halifaxpartnership.com/build-your-career/halifax-connector-program/) - Halifax, Nova Scotia connector program to help grow your professional network
 - [Third Wednesday](https://www.facebook.com/thirdwednesday/) - Halifax, Nova Scotia tech, media and marketing meetup 
 - [Queer Tech Halifax Meetup](https://community.queertech.org/events?administrative_area_level_1=NS&administrative_area_level_2=Halifax+Regional+Municipality&country=Canada&country_code=CA&lat=44.8857087&lng=-63.1005273&bounds=%5B%5B45.2755641%2C-64.24085219999999%5D%2C%5B43.9251279%2C-59.6619676%5D%5D&address=Halifax+Regional+Municipality%2C+NS%2C+Canada&location_level=administrative_area_level_2) - Halifax, Nova Scotia meetup to connect communities to support and empower 2SLGBTQIA+ people in the tech industry
+- [Tech Talk Atlantic](https://techtalkatlantic.com/?post_type=tribe_events) - Halifax, Nova Scotia monthly tech related talks
+- [Tribe Network](https://www.tribenetwork.ca/) - Halifax, Nova Scotia entrepreneurship & innovation hub committed to supporting black, indigenous and people of colour 
 
 ## New Brunswick
 
+- [New Brunswick Data Collective](https://www.nbdata.ca/) - New Brunswick data hub, up and coming data community 
 - [CollabHub Atlantic](https://collabhubatlantic.ca/) - New Brunswick tech hub with events, job board, upskilling, and tech news
 - [Opportunities NB - Featured Opportunities](https://onbcanada.ca/businesses/about-us/career-seekers/featured-opportunities/) - New Brunswick Business Development, top monthly jobs recap
 - [Ignite](https://myignite.ca/) - Fredericton, New Brunswick economic development supporting entrepreneurship, hosting tech events and job seeker tools
