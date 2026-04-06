@@ -37,7 +37,8 @@ Please share with anyone who might find it useful and give the repo a star.
 - [Third Wednesday](https://www.facebook.com/thirdwednesday/) - Halifax, Nova Scotia tech, media and marketing meetup 
 - [Queer Tech Halifax Meetup](https://community.queertech.org/events?administrative_area_level_1=NS&administrative_area_level_2=Halifax+Regional+Municipality&country=Canada&country_code=CA&lat=44.8857087&lng=-63.1005273&bounds=%5B%5B45.2755641%2C-64.24085219999999%5D%2C%5B43.9251279%2C-59.6619676%5D%5D&address=Halifax+Regional+Municipality%2C+NS%2C+Canada&location_level=administrative_area_level_2) - Halifax, Nova Scotia meetup to connect communities to support and empower 2SLGBTQIA+ people in the tech industry
 - [Tech Talk Atlantic](https://techtalkatlantic.com/?post_type=tribe_events) - Halifax, Nova Scotia monthly tech related talks
-- [Tribe Network](https://www.tribenetwork.ca/) - Halifax, Nova Scotia entrepreneurship & innovation hub committed to supporting black, indigenous and people of colour 
+- [Tribe Network](https://www.tribenetwork.ca/) - Halifax, Nova Scotia entrepreneurship & innovation hub committed to supporting black, indigenous and people of colour
+- [Halifax Women in Machine Learning and Data Science](https://www.meetup.com/halifax-women-in-machine-learning-and-data-science/) - Halifax, Nova Scotia meetup to support and promote women and gender minorities in the fields of machine learning and data science
 
 ## New Brunswick
 
